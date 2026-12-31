@@ -7,10 +7,9 @@
 #   Um animal: gato
 #   Um lugar: ônibus
 #   Uma comida: pastel
-#   Era uma vez um gato que morava no ônibus e só comia pastel.
+#   Nesta história tem gato, ônibus e pastel. Que confusão!
 #
-# Dica: teste com palavras diferentes e veja se a frase continua fazendo
-# sentido.
+# Dica: teste também com girafa, praia e bolo. A frase continua certa?
 
 # Escreva seu código aqui embaixo:
 

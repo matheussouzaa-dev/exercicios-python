@@ -7,7 +7,7 @@
 #   De: Ana
 #   Para: Beto
 #   Mensagem: Chego às 8
-#   Beto, a Ana deixou um recado: Chego às 8
+#   Beto, recado de Ana: Chego às 8
 #
 # Dica: a ordem em que você pergunta não precisa ser a ordem em que você
 # mostra.

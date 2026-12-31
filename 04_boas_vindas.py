@@ -6,7 +6,8 @@
 # Exemplo:
 #   Seu nome: Ana
 #   Sua cidade: Recife
-#   Olá, Ana! Que bom ter alguém de Recife por aqui.
+#   Olá, Ana! Que bom ter você por aqui.
+#   Cidade: Recife
 #
 # Dica: guarde cada resposta do input em uma variável.
 
